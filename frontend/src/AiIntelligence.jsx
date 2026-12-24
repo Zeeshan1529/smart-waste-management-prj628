@@ -346,7 +346,7 @@ function AiIntelligence() {
               <h2>Waste Vision</h2>
             </div>
 
-            <div className="model-chip">RESNET-18</div>
+            <div className="model-chip">RESNET-18 V2</div>
           </div>
 
           <p className="ai-card-description">

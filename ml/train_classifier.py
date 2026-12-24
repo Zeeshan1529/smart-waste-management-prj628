@@ -33,8 +33,8 @@ DATA_DIR = (
     / "dataset-resized"
 )
 
-MODEL_DIR = PROJECT_ROOT / "ml" / "models"
-REPORT_DIR = PROJECT_ROOT / "ml" / "reports"
+MODEL_DIR = PROJECT_ROOT / "ml" / "legacy_v1" / "models"
+REPORT_DIR = PROJECT_ROOT / "ml" / "legacy_v1" / "reports"
 
 MODEL_PATH = MODEL_DIR / "waste_classifier_resnet18.pth"
 METRICS_PATH = REPORT_DIR / "classification_metrics.json"
