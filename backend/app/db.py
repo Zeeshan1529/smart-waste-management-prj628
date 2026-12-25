@@ -21,6 +21,8 @@ DATABASE_URL = URL.create(
     database=DB_NAME,
 )
 
+DATABASE_URL = os.getenv("DATABASE_URL") or DATABASE_URL
+
 engine = create_engine(
     DATABASE_URL,
     pool_pre_ping=True,

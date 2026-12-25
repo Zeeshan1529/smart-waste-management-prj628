@@ -1,0 +1,4 @@
+model,cv_rmse_kg,cv_mae_kg,cv_r2,best_parameters
+Gradient Boosting,6.899363374084288,5.5336714672784675,0.8205983061630878,"{'model__learning_rate': 0.05, 'model__max_depth': 2, 'model__n_estimators': 200, 'model__subsample': 0.8}"
+Linear Regression,7.00587057373304,5.58170220753893,0.8162741568742469,{}
+Ridge Regression,7.0058941709327245,5.581723447246743,0.8162729052241533,{'model__alpha': 0.001}

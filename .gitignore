@@ -13,3 +13,6 @@ data/dataset-resized/
 
 # Generated ML artifacts
 ml/models/
+
+# Backup files
+*.bak

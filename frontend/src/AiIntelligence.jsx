@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-const API = 'http://127.0.0.1:8000';
+const API = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000';
 
 function AiIntelligence() {
   const [prediction, setPrediction] = useState(null);
@@ -190,7 +190,7 @@ function AiIntelligence() {
               <h2>Waste Generation Forecast</h2>
             </div>
 
-            <div className="model-chip">RANDOM FOREST</div>
+            <div className="model-chip">GRADIENT BOOSTING</div>
           </div>
 
           <p className="ai-card-description">

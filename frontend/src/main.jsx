@@ -4,7 +4,7 @@ import { createRoot } from 'react-dom/client';
 import './styles.css';
 import AiIntelligence from './AiIntelligence';
 
-const API = 'http://127.0.0.1:8000';
+const API = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000';
 
 const NAV_ITEMS = [
   { id: 'command', label: 'Command Center', icon: '⌂' },

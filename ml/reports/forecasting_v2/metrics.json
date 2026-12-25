@@ -1,0 +1,22 @@
+{
+    "model": "GradientBoostingRegressor",
+    "dataset": "Synthetic waste-generation data",
+    "training_rows": 1164,
+    "testing_rows": 294,
+    "hyperparameters": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 200,
+        "subsample": 0.8
+    },
+    "test_metrics": {
+        "mae_kg": 7.071805886804845,
+        "rmse_kg": 9.10952656324214,
+        "r2": 0.6991530615829047
+    },
+    "baseline_metrics": {
+        "mae_kg": 8.543979591836733,
+        "rmse_kg": 10.491697900241503,
+        "r2": 0.6009332565812482
+    }
+}

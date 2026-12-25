@@ -11,7 +11,7 @@ MODEL_PATH = (
     PROJECT_ROOT
     / "ml"
     / "models"
-    / "waste_generation_model.joblib"
+    / "waste_generation_model_v2.joblib"
 )
 
 
